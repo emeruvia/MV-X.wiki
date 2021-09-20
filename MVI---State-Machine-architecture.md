@@ -20,6 +20,11 @@ Model View Intent - using state machines
 - Object creation, which is expensive. If too many objects are created at once it can cause a memory heap slowing down the garbage collection which could lead to memory leaks.
 - SingleLiveEvents. To create these with MVI architecture (for example displaying a snackbar message), you should have a state with showMessage = true attribute and render it by showing the snackbar. However, what if a config change comes into play? Then you should display the latest state, which would present the snackbar again. Although that’s correct behavior, it is not so user friendly. We have to create another state telling us not to display the message again. A couple of seconds after emitting the state with showMessage = true we have to create a new state with showMessage = false (e.g. by using the RxJava timer operator). It is not the most ideal solution, but that’s how it is usually done.
 
+```
+MV-X repository is meant to be a sample app used to compare MVI-State Machine architecture with MVVM and traditional MVI architecture.
+V1.0 - MVVM and MVI-StateMachine basic implementation is completed
+```
+
 ### Resources
 - **Recommended** video for MVI architecture - [Orbit MVI](https://www.youtube.com/watch?v=E6obYmkkdko )
 - [Difference between MVC/MVVM/MVP and MVI](https://stackoverflow.com/questions/59205614/what-is-the-difference-between-mvi-compared-to-mvc-and-mvvm)
